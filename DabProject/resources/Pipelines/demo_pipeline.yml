@@ -1,0 +1,16 @@
+resources:
+  pipelines:
+    pipeline_Demo_Pipeline:
+      id: d2e10c53-a36c-46ab-b330-3ef1790148f4
+      name: Demo_Pipeline
+      libraries:
+        - glob:
+            include: ../../src/Pipelines/Demo_Pipeline/transformations/**
+      schema: default
+      continuous: false
+      development: false
+      photon: true    
+      channel: CURRENT
+      catalog: ${var.catalog_name}
+      serverless: true
+      root_path: ../../src/Pipelines/Demo_Pipeline
